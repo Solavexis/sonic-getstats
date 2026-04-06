@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "sonic-getstats",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "e3655ba6-e6dc-4114-8d91-76086b578e37",
+			"database_name": "pstd-getstats"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
